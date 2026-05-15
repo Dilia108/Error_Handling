@@ -194,7 +194,7 @@ I changed the schedule to have it run every minute and let the workflow run by i
 
 With triggering the error is working very well:
 
-![full_test](image.png)
+![full_test](screenshots/image-32.png)
 
 Webhook post:
 
